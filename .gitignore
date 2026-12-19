@@ -1,0 +1,17 @@
+# Documentation-only stub: no data dumps, credentials or build output belong here.
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+credentials*
+data/
+datasets/
+*.csv
+*.parquet
+*.sqlite*
+*.db
+node_modules/
+__pycache__/
+.DS_Store
